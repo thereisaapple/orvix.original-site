@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORVIX - Premium Wearable Accessories</title>
+<style>
+:root{--bg:#050505;--panel:#0e0e0e;--text:#f4f4f4;--muted:#a5a5a5;--line:#262626}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;letter-spacing:.02em}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 7vw;background:linear-gradient(to bottom,rgba(0,0,0,.8),rgba(0,0,0,0));}
+.logo{font-size:30px;letter-spacing:.45em;font-weight:500}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:12px;text-transform:uppercase}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:110px 7vw 60px;background:radial-gradient(circle at 70% 30%,#242424,transparent 38%)}
+.hero h1{font-size:76px;line-height:.94;margin:0 0 28px;letter-spacing:.08em}.hero p{max-width:520px;color:var(--muted);line-height:1.8;font-size:16px}
+.cta{margin-top:34px;display:flex;gap:14px}.btn{padding:15px 22px;border:1px solid #fff;color:#fff;text-decoration:none;text-transform:uppercase;font-size:12px;letter-spacing:.18em}.btn.alt{background:#fff;color:#000}
+.product-card{background:linear-gradient(135deg,#161616,#050505);border:1px solid var(--line);border-radius:30px;padding:36px;min-height:470px;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 100px rgba(0,0,0,.55)}
+.band{width:78%;height:160px;border-radius:90px;border:28px solid #222;position:relative;box-shadow:inset 0 0 20px #000,0 30px 80px rgba(0,0,0,.7)}
+.band:after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:115px;height:230px;border-radius:60px;background:linear-gradient(#111,#000);border:3px solid #333;box-shadow:0 10px 40px #000}
+section{padding:95px 7vw;border-top:1px solid var(--line)}.eyebrow{color:var(--muted);text-transform:uppercase;font-size:12px;letter-spacing:.24em;margin-bottom:18px}
+h2{font-size:44px;margin:0 0 22px;letter-spacing:.05em}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.tile{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:190px}.tile h3{letter-spacing:.18em}.tile p{color:var(--muted);line-height:1.65}
+.collection{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.item{background:#f4f4f4;color:#050505;padding:26px;border-radius:2px;min-height:280px}.mini-band{height:120px;border-radius:70px;border:18px solid #111;margin:16px 0}.item h3{letter-spacing:.2em}.item p{color:#555}
+.lifestyle{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.photo{min-height:360px;background:linear-gradient(135deg,#111,#333);border:1px solid var(--line);padding:28px;display:flex;align-items:end}.photo h3{font-size:28px;letter-spacing:.18em}
+footer{padding:55px 7vw;display:flex;justify-content:space-between;border-top:1px solid var(--line);color:var(--muted)}
+@media(max-width:900px){.hero,.lifestyle{grid-template-columns:1fr}.grid,.collection{grid-template-columns:1fr 1fr}.hero h1{font-size:48px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">ORVIX</div><div class="navlinks"><span>Performance</span><span>Recovery</span><span>Collection</span><span>OEM</span></div></nav>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Premium wearable essentials</div>
+    <h1>OPTIMIZE.<br>PERFORM.<br>LIVE BETTER.</h1>
+    <p>ORVIX builds minimalist wearable accessories for people who treat recovery, focus, training, and lifestyle as one system.</p>
+    <div class="cta"><a class="btn alt" href="#collection">View Collection</a><a class="btn" href="#standard">The Standard</a></div>
+  </div>
+  <div class="product-card"><div class="band"></div></div>
+</section>
+
+<section id="standard">
+  <div class="eyebrow">The ORVIX Standard</div>
+  <h2>Designed for every moment.</h2>
+  <div class="grid">
+    <div class="tile"><h3>PERFORMANCE</h3><p>Built for workouts, sweat, motion, and daily durability.</p></div>
+    <div class="tile"><h3>RECOVERY</h3><p>Comfort-first materials for sleep tracking and all-day wear.</p></div>
+    <div class="tile"><h3>FOCUS</h3><p>Minimal design that fits work, travel, and high-performance routines.</p></div>
+    <div class="tile"><h3>LIFESTYLE</h3><p>Quiet luxury aesthetics made to blend with modern wardrobes.</p></div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="eyebrow">Initial Collection</div>
+  <h2>Four bands. One ecosystem.</h2>
+  <div class="collection">
+    <div class="item"><div class="mini-band"></div><h3>CORE</h3><p>Silicone performance band.</p></div>
+    <div class="item"><div class="mini-band"></div><h3>FLOW</h3><p>Premium nylon loop.</p></div>
+    <div class="item"><div class="mini-band"></div><h3>STEEL</h3><p>Stainless mesh band.</p></div>
+    <div class="item"><div class="mini-band"></div><h3>RECOVER</h3><p>Ultra-soft sleep band.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="lifestyle">
+    <div class="photo"><h3>BUILT FOR RECOVERY.<br>MADE FOR PERFORMANCE.</h3></div>
+    <div class="photo"><h3>MINIMAL TECH.<br>MAXIMUM ROUTINE.</h3></div>
+  </div>
+</section>
+</main>
+<footer><div>ORVIX</div><div>hello@orvix.com</div><div>Tokyo / Global</div></footer>
+</body>
+</html>
